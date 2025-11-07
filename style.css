@@ -1,0 +1,72 @@
+body{
+height: 100vh;
+justify-content: center;
+align-items: center;
+display: flex;
+background-image: url("818af12fe476313c6cd407561e607dd3.jpg");
+background-position: bottom;
+background-repeat: no-repeat;
+background-size: cover;
+overflow: hidden;
+}
+
+.date{
+    display: inline-block;
+    justify-content: center;
+    align-items: center;
+    
+    padding : 40px 70px;
+    
+    font-family: 'Arial', sans-serif;
+    
+
+
+
+      background: rgba(255, 255, 255, 0.2); 
+    
+    /* 2. Apply the blur effect to the background behind the div */
+    backdrop-filter: blur(10px);
+    /* Include webkit prefix for broader browser compatibility */
+    -webkit-backdrop-filter: blur(10px); 
+
+    /* 3. Add depth and style */
+    border-radius: 16px;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+
+    /* 4. Optional: Add a subtle, light border */
+    border: 1px solid rgba(255, 255, 255, 0.3);
+   
+    
+    text-align: center;
+}
+
+
+
+.heading{
+    letter-spacing: 3px;
+    font-size: 16px;
+   
+    color: white;
+}
+
+
+.time{
+    font-size: 100px;
+    font-weight: bold;
+    color: white;
+    text-shadow: rgb(0, 0, 0) 1px 8px 10px;
+    padding: 0;
+    margin: 0px;
+}
+
+.date-month{
+    letter-spacing: 3px;
+    font-size: 16px;
+    color: white;
+}
+
+.day{
+    letter-spacing: 3px;
+    font-size: 16px;
+    color: white;
+}
